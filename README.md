@@ -4,10 +4,6 @@
 
 This project analyzes survey responses from 630 participants to explore salary trends, preferred programming languages, career challenges, and job satisfaction within the data industry.
 
-## Dashboard Preview
-
-![Power BI Dashboard](Dashboard.png)
-
 ## Tools & Technologies
 
 - Microsoft Power BI
